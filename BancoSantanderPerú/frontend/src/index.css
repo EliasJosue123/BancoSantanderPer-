@@ -1,0 +1,8 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #ffffff; color: #2d3436; }
+.btn { padding: 0.75rem 1.5rem; border: none; border-radius: 25px; cursor: pointer; font-size: 1rem; font-weight: 600; transition: background 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+.btn-danger { background: #FF0000; color: white; } /* Rojo oficial Caja Cusco */
+.btn-danger:hover { background: #CC0000; }
+.btn-primary { background: #002A54; color: white; } 
+.btn-primary:hover { background: #001A33; }
+.error-msg { color: #e74c3c; font-size: 0.875rem; margin-top: 0.5rem; font-weight: 500; }
